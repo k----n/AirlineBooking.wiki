@@ -2,7 +2,10 @@
 ## login
 ## menu
 ## search
-## agent
+## user
+* User class: indicates whether user is an airline agent or not
+* record_dep(connection): Allows airline agent to record departure time from list of scheduled flights.
+* record_arr(connection): Allows airline agent to record arrival time from list of scheduled flights.
 ## bookings
 * list(connection, user): Lists the bookings of the user with options to get more info cancel booking.  
 
