@@ -10,6 +10,7 @@
 ## Creating Account
 
 This step may be skipped if you already have an account.  
+
 1. Type '1' into terminal and press enter  
 2. Follow prompts to create new account  
 
