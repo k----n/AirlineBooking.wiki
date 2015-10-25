@@ -4,4 +4,9 @@
 ## search
 ## agent
 ## bookings
-## verification
+## verify
+* char20(input)
+* char4(input)
+* rowSelection(entry, max)
+* isTimeFormat(input)
+* isDateFormat(input)
