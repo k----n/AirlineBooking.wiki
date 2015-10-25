@@ -4,6 +4,8 @@
 ## search
 ## agent
 ## bookings
+* list(connection, user): Lists the bookings of the user with options to get more info cancel booking.  
+
 ## verify
 * char20(input): Verifies that input is char(20).  
 * char4(input): Verifies that input is char(4).  
