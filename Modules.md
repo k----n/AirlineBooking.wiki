@@ -6,7 +6,7 @@
 ## bookings
 ## verify
 * char20(input)  
-  > Verifies that input is char(20).
+  ** Verifies that input is char(20).
 * char4(input)  
   > Verifies that input is char(4).
 * rowSelection(entry, max)  
