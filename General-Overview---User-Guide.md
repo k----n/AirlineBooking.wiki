@@ -26,7 +26,7 @@ After successfully logging in:
 2. Enter a source as an airport code, or city name or airport name; the closest matching results will be returned  
 3. Enter a destination as an airport code, or city name, or airport name; the closest matching results will be returned  
 4. Enter a date in the format 'DD-MON-YYYY'   
-5. All results that match or partially match the entered criteria is returned  
+All results that match or partially match the entered criteria is returned  
 
 ## List Existing Booking(s) and View Detailed Information
 
@@ -58,3 +58,9 @@ This feature is only available for airline agents. If the 4 option appears in yo
 1. Type '4' into terminal and press enter  
 2. Type in row number of flight you would like to modify  
 3. Enter new time in 'HH:MM' format, you will be returned to the list of flights. You can select more flights to modify or press enter to exit.  
+
+## Searching and booking a round trip  
+1. Type
+2. Enter a return date in the format 'DD-MON-YYYY' 
+If there are any valid trips they are displayed
+3. Choose a trip by entering a number corresponding to the trip and press enter
