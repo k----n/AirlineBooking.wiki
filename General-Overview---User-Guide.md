@@ -26,6 +26,7 @@ It is now possible to login with this new user.
 ## Search/Booking a Flight
 
 After successfully logging in:  
+
 1. Type '0' into the terminal and press enter  
 2. Enter a source as an airport code, or something similar to a city name or airport name; the closest matching results will be returned  
 3. Enter a destination as an airport code, or something similar to a city name airport name; the closest matching results will be returned  
@@ -55,8 +56,10 @@ All results that match or partially match the entered criteria with the chosen s
 ## Logout or Exit
 
 If logged in:  
+
 1. Type '2' into terminal and press enter to logout  
 Afterwards, or if already in the login menu:  
+
 2. Type '2' into terminal again and press enter to exit the program 
 
 ## Record Flight Departure
