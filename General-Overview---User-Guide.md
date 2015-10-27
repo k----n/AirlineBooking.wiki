@@ -22,10 +22,10 @@ This step may be skipped if you already have an account.
 ## Search/Booking a Flight
 
 After successfully logging in:
-1. Type '0' to enter the search screen
-2. Enter a source as an airport code, or city name or airport name; the closest matching results will be returned
-3. Enter a destination as an airport code, or city name, or airport name; the closest matching results will be returned
-4. Enter a date in the format 'DD-MON-YYYY' 
+1. Type '0' to enter the search screen  
+2. Enter a source as an airport code, or city name or airport name; the closest matching results will be returned  
+3. Enter a destination as an airport code, or city name, or airport name; the closest matching results will be returned  
+4. Enter a date in the format 'DD-MON-YYYY'   
 5. All results that match or partially match the entered criteria is returned  
 
 ## List Existing Booking(s) and View Detailed Information
