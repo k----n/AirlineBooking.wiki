@@ -2,6 +2,7 @@
 * make(user, row, connection): function to create a booking based off the user's input of name and country  
 * genTicket(cursor): function to generate a ticket  
 * list(connection, user): function to display the results in the terminal in a easy to read table  
+* round_trip(user, row, return_date, connection): create a round trip based off the entered date      
 
 ## database
 * connect(connection_url): function to connect to oracle database
