@@ -1,3 +1,4 @@
+## General Usage Flowchart
 ![](http://i.imgur.com/xNtnolK.jpg?1)
 
 ## Running System
@@ -86,4 +87,5 @@ This feature is only available for airline agents. If the 4 option appears in yo
 2. Type in row number of flight you would like to modify  
 3. Enter new time in 'HH:MM' format, you will be returned to the list of flights. You can select more flights to modify or press enter to exit.  
 
-
+## Data flow diagram
+![](http://i.imgur.com/jAElQaU.jpg)
