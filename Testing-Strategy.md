@@ -8,7 +8,8 @@
 7. Search for flights:  "YEG", "yul", "22-sep-2015"  
 8. Select the option to sort by connections: "1"
 9. Select the flight "6" to book  
-10. Enter "Kalvin" as a name, and then U.S.A as the country  
+10. Enter "Kalvin" as a name, and then "Canada" for the country field
+11. Book another flight
 8. Book some flights that are returned:  "6"  
 9. Go back to main menu and enter the "View Detailed Information about Bookings" menu  
 10. View details on the flights that were selected earlier: "1"  
