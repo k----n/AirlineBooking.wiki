@@ -1,4 +1,4 @@
-**User Testing**  *A user 'script' to test possible situations a user may experience starting from opening the program to logging out*   
+**User Testing**:  *A user 'script' to test possible situations a user may experience starting from opening the program to logging out*   
 1. An initial set of test data was added to the Oracle database.   
 2. Log into an existing user: "steven@email.com", "pass"  
 3. Logout, go to create a new user  
@@ -19,7 +19,7 @@
 18. See details  
 19. Return to the main menu and logout and quit the program  
 
-**Airline Agent Testing** *An airline agent 'script to test possible situations an airline starting from making their own booking, performing airline agent exclusive options, and then logging out*   
+**Airline Agent Testing**: *An airline agent 'script to test possible situations an airline starting from making their own booking, performing airline agent exclusive options, and then logging out*   
 1. Log in to an existing airline agent account. Creating a airline agent is not possible.    
 2. Search for a flight "Pearson", "Trudeau", "22-sep-2015"  
 3. Book flight number 1 under "Steven", "China"  
