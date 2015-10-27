@@ -1,3 +1,5 @@
+![](http://i.imgur.com/xNtnolK.jpg?1)
+
 ## Running System
 
 1. cd to directory of main.py
