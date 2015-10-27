@@ -13,7 +13,8 @@ This step may be skipped if you already have an account. Proceed to "Logging In"
 
 1. Type '1' into terminal and press enter  
 2. Enter an e-email that is up to 20 characters and press enter  
-3. Enter a password that is up to 4 characters and press enter  
+3. Enter a password that is up to 4 characters and press enter   
+
 A new user account is created in the database based off what was entered in the previous two prompts  
 It is possible to login with this new user now  
 
