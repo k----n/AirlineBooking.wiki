@@ -1,4 +1,4 @@
-**User Testing**  A user 'script' to test possible situations a user nay experience
+**User Testing**  A user 'script' to test possible situations a user nay experience  
 1. An initial set of test data was added to the Oracle database.   
 2. Log into an existing user: "steven@email.com", "pass"  
 3. Logout, go to create a new user  
