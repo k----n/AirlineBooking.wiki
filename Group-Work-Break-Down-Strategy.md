@@ -10,6 +10,7 @@
 * Made airline agent files
 * Fine tuned queries
 
-Time spent was equal between members. All nighters were pulled together.  Total time: approximately 33 hours  
-Progress made by each member: Steven - 40%, Kalvin - 60%  
-Method of coordination: Working beside each other. GitHub to host code  
+## Breakdown
+* Time spent was equal between members. All nighters were pulled together.  Total time: approximately 33 hours  
+* Progress made by each member: Steven - 40%, Kalvin - 60%  
+* Method of coordination: Working beside each other. GitHub to host code  
