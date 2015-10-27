@@ -30,7 +30,7 @@ After successfully logging in:
 1. Type '0' into the terminal and press enter  
 2. Enter a source as an airport code, or something similar to a city name or airport name; the closest matching results will be returned  
 3. Enter a destination as an airport code, or something similar to a city name airport name; the closest matching results will be returned  
-4. Enter a date in the format 'DD-MON-YYYY'   
+4. Enter a date in the format 'DD-MON-YYYY'           
 5.1. Enter 0 and hit enter to sort by prices by lowest to highest   
 5.2. Enter 1 and hit enter to sort by number of connections where direct flights are listed first   
 
