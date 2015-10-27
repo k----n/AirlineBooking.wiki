@@ -31,11 +31,10 @@ After successfully logging in:
 2. Enter a source as an airport code, or something similar to a city name or airport name; the closest matching results will be returned  
 3. Enter a destination as an airport code, or something similar to a city name airport name; the closest matching results will be returned  
 4. Enter a date in the format 'DD-MON-YYYY'           
-
 5.1. Enter 0 and hit enter to sort by prices by lowest to highest   
 5.2. Enter 1 and hit enter to sort by number of connections where direct flights are listed first   
 
-All results that match or partially match the entered criteria with the chosen search option is returned. If no flights exist, there will be a message saying No flights are found and pressing enter will return to the main menu  
+All results that match or partially match the entered criteria with the chosen search option is returned. If no flights exist, there will be a message saying No flights are found and pressing enter will return to the main menu   
 
 6.1. To search for round-trips: enter "yes" and enter the a return date in the format 'DD-MON-YYYY'  
 6.2. To book a flight: enter "no when asked about round trips. Now choose a row number corresponding to the flight    
