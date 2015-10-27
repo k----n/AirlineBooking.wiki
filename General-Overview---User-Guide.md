@@ -40,7 +40,9 @@ All results that match or partially match the entered criteria is returned
 
 ## Logout or Exit
 
+If logged in:  
 1. Type '2' into terminal and press enter to logout  
+Afterwards, or if already in the login menu:  
 2. Type '2' into terminal again and press enter to exit the program 
 
 ## Record Flight Departure
