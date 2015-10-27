@@ -17,9 +17,16 @@ This step may be skipped if you already have an account.
 ## Logging In
 
 1. Type '0' into terminal and press enter  
-2. Follow prompts to login, re-attempt if error occurs  
+2. Follow prompts to login, re-attempt if error occurs or enter '1' to create a new account  
 
 ## Search/Booking a Flight
+
+After successfully logging in:
+1. Type '0' to enter the search screen
+2. Enter a source as an airport code, or city name or airport name; the closest matching results will be returned
+3. Enter a destination as an airport code, or city name, or airport name; the closest matching results will be returned
+4. Enter a date in the format 'DD-MON-YYYY' 
+5. All results that match or partially match the entered criteria is returned  
 
 ## List Existing Booking(s) and View Detailed Information
 
@@ -34,7 +41,7 @@ This step may be skipped if you already have an account.
 ## Logout or Exit
 
 1. Type '2' into terminal and press enter to logout  
-2. Type '2' into terminal again and press enter to exit  
+2. Type '2' into terminal again and press enter to exit the program 
 
 ## Record Flight Departure
 
