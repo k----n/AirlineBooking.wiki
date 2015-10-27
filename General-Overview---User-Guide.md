@@ -40,11 +40,11 @@ After successfully logging in:
 
 All results that match or partially match the entered criteria with the chosen search option is returned. If no flights exist, there will be a message saying No flights are found and pressing enter will return to the main menu   
 
-6.1. To search for round-trips: enter "yes" and enter the a return date in the format 'DD-MON-YYYY'  
-6.2. To book a flight: enter "no when asked about round trips. Now choose a row number corresponding to the flight    
-7. Enter a name to be connected to the booking  
-8. Enter a country (up to 10 characters is accepted) to be connected to the booking  
-9. After seeing a confirmation message that the booking has been created successfully, press enter to return to the main menu  
+6. To book a flight: choose a row number corresponding to the flight 
+7. To search for round-trips: enter "yes" and enter the a return date in the format 'DD-MON-YYYY'   
+8. Enter a name to be connected to the booking  
+9. Enter a country (up to 10 characters is accepted) to be connected to the booking  
+10. After seeing a confirmation message that the booking has been created successfully, press enter to return to the main menu  
 
 
 ## List Existing Booking(s) and View Detailed Information
