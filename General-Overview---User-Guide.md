@@ -34,12 +34,14 @@ After successfully logging in:
 5.1. Enter 0 and hit enter to sort by prices by lowest to highest   
 5.2. Enter 1 and hit enter to sort by number of connections where direct flights are listed first   
 
-All results that match or partially match the entered criteria with the chosen search option is returned. If no flights exist, there will be a message saying No flights are found and pressing enter will return to the main menu
+All results that match or partially match the entered criteria with the chosen search option is returned. If no flights exist, there will be a message saying No flights are found and pressing enter will return to the main menu  
 
-6. To book a flight choose a row number corresponding to the flight    
+6.1. To search for round-trips: enter "yes" and enter the a return date in the format 'DD-MON-YYYY'  
+6.2. To book a flight: enter "no when asked about round trips. Now choose a row number corresponding to the flight    
 7. Enter a name to be connected to the booking  
 8. Enter a country (up to 10 characters is accepted) to be connected to the booking  
 9. After seeing a confirmation message that the booking has been created successfully, press enter to return to the main menu  
+
 
 ## List Existing Booking(s) and View Detailed Information
 
@@ -81,8 +83,4 @@ This feature is only available for airline agents. If the 4 option appears in yo
 2. Type in row number of flight you would like to modify  
 3. Enter new time in 'HH:MM' format, you will be returned to the list of flights. You can select more flights to modify or press enter to exit.  
 
-## Searching and booking a round trip  
-1. Type
-2. Enter a return date in the format 'DD-MON-YYYY' 
-If there are any valid trips they are displayed
-3. Choose a trip by entering a number corresponding to the trip and press enter
+
