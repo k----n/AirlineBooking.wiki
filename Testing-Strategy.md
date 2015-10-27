@@ -1,4 +1,4 @@
-**User Testing**  *A user 'script' to test possible situations a user nay experience*   
+**User Testing**  *A user 'script' to test possible situations a user nay experience starting from opening the program to logging out*   
 1. An initial set of test data was added to the Oracle database.   
 2. Log into an existing user: "steven@email.com", "pass"  
 3. Logout, go to create a new user  
@@ -15,7 +15,7 @@
 14. Go back to main menu and enter the "View Detailed Information about Bookings" menu  
 15. View details on the flight that was selected earlier: "1"  
 16. Cancel flight 1 by inputting "cancel"  
-12. Book a round trip  
-13. See details  
-12. Return to the main menu and logout  
+17. Book a round trip  
+18. See details  
+19. Return to the main menu and logout  
 
